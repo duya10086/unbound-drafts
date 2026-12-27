@@ -10,12 +10,12 @@
 
 ## 归档范围
 
-- `source/memory-core.js`：会话数据库、记忆记录、状态索引、分支、检索与原子操作。
-- `source/protocol.js`：模型输出的记忆增量协议、提示词上下文构造、协议块解析与清理。
-- `source/snapshot-chain.js`：基础快照、增量快照与快照链重放。
+- `memory-core.js`：会话数据库、记忆记录、状态索引、分支、检索与原子操作。
+- `protocol.js`：模型输出的记忆增量协议、提示词上下文构造、协议块解析与清理。
+- `snapshot-chain.js`：基础快照、增量快照与快照链重放。
 - `source/index.integration-reference.js`：原插件完整入口文件，保留记忆事件监听、IndexedDB 适配、记忆管理界面和提示词注入的原始集成位置，供将来拆分时对照。
 - `source/style.integration-reference.css`：原插件样式基线，包含记忆工作区及终端共享样式。
-- `tests/`：记忆核心、原子提交、协议与酒馆兼容相关测试。
+- `test/`：记忆核心、原子提交和协议单元测试，可在本目录执行 `npm test`。`tests/st1191-compat.test.js`：依赖原始完整插件结构的宿主集成参考测试。
 - `docs/`：酒馆 1.19.1 API 审计记录。
 
 ## 当前插件的边界
