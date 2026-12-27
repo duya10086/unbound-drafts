@@ -1,0 +1,9 @@
+{
+  "name": "unbound-memory-engine-archive",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check memory-core.js && node --check protocol.js && node --check snapshot-chain.js"
+  }
+}
